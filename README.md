@@ -32,6 +32,9 @@ Alternatively, to only build the JavaScript files you can run the `bundle` scrip
 ```bash
 python pnpm.py install --frozen-lockfile
 python pnpm.py run bundle
+
+# Standalong
+npm run bundle:standalone
 ```
 
 This will automatically select an available runtime and invoke `pnpm` to build it.
