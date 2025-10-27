@@ -19,5 +19,15 @@ async function getPlayerCode() {
         }
     }
     
-    throw new Error('未找到有效的播放器代码');
+    throw new Error('could not find player code');
 }
+
+ytHook.solver({ 
+    type: "player", 
+    player: playerCode.playerCode, 
+    output_preprocessed: false, 
+    requests: [
+        { type: "n", challenges: ["ZdZIqFPQK-Ty8wId"] },
+        { type: "sig", challenges: ["gN7a-hudCuAuPH6fByOk1_GNXN0yNMHShjZXS2VOgsEItAJz0tipeavEOmNdYN-wUtcEqD3bCXjc0iyKfAyZxCBGgIARwsSdQfJ2CJtt"] }
+    ] 
+})
