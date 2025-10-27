@@ -29,6 +29,9 @@ Alternatively, to only build the JavaScript files you can run the `bundle` scrip
 
 ```bash
 python hatch_build.py
+
+# Standalong
+npm run bundle:standalone
 ```
 
 This will automatically select an available runtime and build using it.
