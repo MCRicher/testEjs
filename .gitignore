@@ -1,6 +1,6 @@
-/dist
 *.py[cd]
 /yt_dlp_ejs/_version.py
 /node_modules
 /.idea
 /.venv
+.DS_Store
