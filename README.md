@@ -37,6 +37,9 @@ bun --bun run bundle
 # Node:
 npm install
 npm run bundle
+
+# Standalong
+npm run bundle:standalone
 ```
 
 ### Tests
