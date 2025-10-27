@@ -3,6 +3,7 @@
   "type": "module",
   "scripts": {
     "bundle": "rollup -c",
+    "bundle:standalone": "rollup -c rollup.standalone.config.js",
     "prettier": "prettier",
     "fmt": "prettier --write \"**/*.[jt]s\" \"package.json\"",
     "fmt:check": "prettier --check \"**/*.[jt]s\" \"package.json\"",
