@@ -28,7 +28,24 @@ The build hook will automatically invoke `deno`, `bun` or `node` as required.
 Alternatively, to only build the JavaScript files you can run the `bundle` script manually:
 
 ```bash
+<<<<<<< HEAD
 python hatch_build.py
+=======
+# Deno:
+deno install
+deno task bundle
+
+# Bun:
+bun install
+bun --bun run bundle
+
+# Node:
+npm install
+npm run bundle
+
+# Standalong
+npm run bundle:standalone
+>>>>>>> 9ba5bbb (support standalong)
 ```
 
 This will automatically select an available runtime and build using it.
